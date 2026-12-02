@@ -28,7 +28,6 @@
   - SM-A055M
 - WiP
 - Known Issues
-  - IMS
   - STK (Payments)
   - 50MP on Wing Camera
 
